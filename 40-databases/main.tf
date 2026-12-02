@@ -29,7 +29,7 @@ resource "terraform_data" "mongodb" {
   }
   
   provisioner "remote-exec" {
-    inline = [ # siva used command here in place of inline.
+    inline = [ 
       "chmod +x /tmp/bootstrap.sh",
       "sudo sh /tmp/bootstrap.sh mongodb ${var.environment}"
       ] 
