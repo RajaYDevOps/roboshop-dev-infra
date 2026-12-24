@@ -11,3 +11,6 @@ variable "zone_id" {
 variable "domain_name" {
     default = "daws-90s.sbs"
 }
+variable "my_sql_root_password" {
+
+}
