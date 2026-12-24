@@ -1,7 +1,6 @@
 resource "aws_ssm_parameter" "sg_id" {  
-  count = length(var.sg_names)
-  name  = "/${var.project}/${var.environment}/${var.sg_names[count.index]}_sg_id" #/roboshop/dev/backend_alb_sg_id , /robshop/dev/mongodb_sg_id
-  type  = "String"
-  value = module.sg[count.index].sg_id
+  name  = "/${var.project}/${var.environment}/mysql_root_password"
+  type  = "SecureString"
+  value = var.my_sql_root_password
   overwrite = true
 }
