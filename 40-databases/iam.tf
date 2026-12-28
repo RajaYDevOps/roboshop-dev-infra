@@ -31,7 +31,7 @@ resource "aws_iam_role" "mysql" {
 
   # Terraform's "jsonencode" function converts a
   # Terraform expression result to valid JSON syntax.
-  policy = file("myysql-iam-policy.json")
+  policy = file("mysql-iam-policy.json")
 }
 
 resource "aws_iam_role_policy_attachment" "mysql" {
