@@ -9,7 +9,7 @@ terraform {
 #remote state storage location
 backend "s3" {
     bucket         = "remote-state-90s-dev2"
-    key            = "roboshop-backend-alb.tfstate" #need to check if name is correct
+    key            = "roboshop-catalogue.tfstate" #need to check if name is correct
     region         = "us-east-1"
     encrypt        = true
     
